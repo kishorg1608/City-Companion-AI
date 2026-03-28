@@ -1,0 +1,5 @@
+{
+  "name": "BridgeAid AI",
+  "description": "Any language, anywhere. Emergency or conversation.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
